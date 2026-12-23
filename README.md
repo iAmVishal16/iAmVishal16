@@ -1,34 +1,13 @@
+# Hi, I'm Vishal
 
-# Hi, I'm Vishal Paliwal! 👋
+I make apps feel premium. I design and build products end to end: iOS, web, backend and AI. 13 years shipping.
 
-## 🚀 About Me
-I'm a **Lead Mobile Engineer**. 
-- 👀 I’m interested in **Swift**, **Objective C**, **Android** and **React Native** Development.
-- 🌱 I’m currently exploring **SwiftUI**
-- 💞️ I’m looking to collaborate on **iOS** and **Android** Development.
-- ✌🏻 V for versatility, adept at learning and exploring diverse **domains**.
-- 📫 How to **reach me**, Email: **paliwalvishal16@gmail.com**
+**Open source**
+- [legendary-Animo](https://github.com/iAmVishal16/legendary-Animo): SwiftUI animations you can read, run and reuse
+- [swiftui-microinteractions](https://github.com/iAmVishal16/swiftui-microinteractions): a free skill that teaches your AI agent to build them
 
-## Skills
-* iOS, Objective-C, Swift, SwiftUI
-* Android: Java, Kotlin, ComposeUI
-* React Native, Flutter/dart (Beginner)
-* Jira/DevOps, **Agile** methodologies
-* UI/UX design, Product designer
-* SVN, GIT
-* RESTAPIs
-* Localhost server with **Node.js**,  **ngrok**
-* OpenAI APIs, Gemini APIs
-* Vercel
-* Supabase, MongoDB, MySQL, Firebase etc
+**My products**
+- [UnlockDM](https://www.tryunlockdm.com): turns Instagram comments into DMs
+- [CopyAgain](https://copyagain.app): save once, paste anytime
 
-## 🛠 Architectures
-MVC, MVVM, MV, VIPER, UDF, etc
-<!---
-## 🔗 Links
-[![Petreon](https://img.shields.io/badge/petreon-FF424D?style=for-the-badge&logo=petreon&logoColor=white)](https://www.patreon.com/iamvishal16)
---->
-<!---
-iAmVishal16/iAmVishal16 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Building an app?** [Book a call](https://eightinity.in/call)
